@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Identity" Version="1.17.1" />
+    <PackageReference Include="Azure.Storage.Files.DataLake" Version="12.25.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Interfaces/" />
+    <Folder Include="Models/" />
+    <Folder Include="Services/" />
+  </ItemGroup>
+
+</Project>
